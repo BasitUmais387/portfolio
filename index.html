@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Frontend portfolio of Muhammad Basit Umais, featuring a dynamic e-commerce cart and a Spotify-inspired audio player."
+    >
+    <title>Muhammad Basit Umais | Frontend Developer</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./css/styles.css">
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header container">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">BU</span>
+        Basit Umais
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container" id="main" tabindex="-1">
+      <section class="hero card" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Frontend Developer · Bahawalpur, Pakistan</p>
+          <h1 id="hero-title">Muhammad<br>Basit Umais</h1>
+          <p>
+            I build responsive websites and interactive interfaces with HTML,
+            CSS, and vanilla JavaScript.
+          </p>
+          <div class="actions">
+            <a class="button button-primary" href="#projects">View projects</a>
+            <a class="button" href="./assets/resume.pdf" download>Download résumé</a>
+          </div>
+        </div>
+
+        <figure class="profile-photo">
+          <img
+            src="./assets/profile.jpg"
+            width="640"
+            height="800"
+            alt="Muhammad Basit Umais profile image"
+            fetchpriority="high"
+          >
+        </figure>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <header class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Frontend projects</h2>
+        </header>
+
+        <div class="project-grid">
+          <article class="project-card card">
+            <figure class="project-media">
+              <img
+                src="./assets/cart.svg"
+                width="720"
+                height="360"
+                alt="Illustration of a product page with cart and quantity controls"
+              >
+              <figcaption>UI illustration</figcaption>
+            </figure>
+
+            <div class="project-copy">
+              <h3>E-commerce Cart</h3>
+              <p>
+                A responsive product page with an interactive image gallery and
+                a cart that updates without reloading the page.
+              </p>
+              <ul class="tags" aria-label="Technologies">
+                <li>HTML</li>
+                <li>CSS Grid</li>
+                <li>Vanilla JavaScript</li>
+              </ul>
+
+              <details>
+                <summary>Implementation details</summary>
+                <p>
+                  Shoppers can add or remove items, change quantities, and see
+                  updated totals immediately. A modal shows the cart, and
+                  thumbnail buttons switch the main product image.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card card">
+            <figure class="project-media">
+              <img
+                src="./assets/player.svg"
+                width="720"
+                height="360"
+                alt="Illustration of a music player with album tiles and playback controls"
+              >
+              <figcaption>UI illustration</figcaption>
+            </figure>
+
+            <div class="project-copy">
+              <h3>Spotify Web Player Clone</h3>
+              <p>
+                A Spotify-inspired interface with a sidebar, a responsive album
+                grid, and a fixed audio player.
+              </p>
+              <ul class="tags" aria-label="Technologies">
+                <li>CSS Grid</li>
+                <li>Flexbox</li>
+                <li>Vanilla JavaScript</li>
+              </ul>
+
+              <details>
+                <summary>Implementation details</summary>
+                <p>
+                  The player supports play, pause, track skipping, and volume
+                  adjustments. The progress bar follows playback, and the
+                  control icon reflects the current state.
+                </p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <header class="section-heading">
+          <p class="eyebrow">Background</p>
+          <h2 id="about-title">Skills &amp; training</h2>
+        </header>
+
+        <div class="info-grid">
+          <article class="info-card card">
+            <h3>Technical skills</h3>
+            <ul>
+              <li>Semantic HTML and responsive layouts</li>
+              <li>CSS Grid, Flexbox, custom properties, and BEM naming</li>
+              <li>Vanilla JavaScript, DOM events, and UI state</li>
+            </ul>
+          </article>
+
+          <article class="info-card card">
+            <h3>Education</h3>
+            <p>
+              <strong>BS Software Engineering</strong><br>
+              The Islamia University of Bahawalpur<br>
+              2023–Present
+            </p>
+          </article>
+
+          <article class="info-card card">
+            <h3>Certifications</h3>
+            <ul>
+              <li>Advanced Web Application Development · NAVTTC</li>
+              <li>HTML5 Application Development · Certiport</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact card" id="contact" aria-labelledby="contact-title">
+        <div>
+          <h2 id="contact-title">Get in touch</h2>
+          <p>Reach out on LinkedIn about junior frontend roles.</p>
+        </div>
+
+        <div class="actions">
+          <a
+            class="button button-primary"
+            href="https://www.linkedin.com/in/muhammad-basit-umais-790347306/"
+          >LinkedIn</a>
+          <a class="button" href="https://github.com/BasitUmais387">GitHub profile</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <span>Muhammad Basit Umais</span>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>
