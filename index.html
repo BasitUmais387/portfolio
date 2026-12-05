@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Frontend portfolio of Muhammad Basit Umais, featuring an interactive running shoe storefront and a Spotify-inspired audio player."
+      content="Frontend portfolio of Muhammad Basit Umais, featuring an interactive running shoe storefront and a Python marketplace listing workbench."
     >
     <title>Muhammad Basit Umais | Frontend Developer</title>
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
@@ -101,32 +101,35 @@
           <article class="project-card card">
             <figure class="project-media">
               <img
-                src="./assets/player.svg"
+                src="./marketplace-card.svg"
                 width="720"
                 height="360"
-                alt="Illustration of a music player with album tiles and playback controls"
+                alt="Illustration of the workbench draft form and sample listing selection"
               >
-              <figcaption>UI illustration</figcaption>
+              <figcaption>Marketplace workflow demo</figcaption>
             </figure>
 
             <div class="project-copy">
-              <h3>Spotify Web Player Clone</h3>
+              <h3>Marketplace Listing Workbench</h3>
               <p>
-                A Spotify-inspired interface with a sidebar, a responsive album
-                grid, and a fixed audio player.
+                A Python desktop app for preparing listing drafts and reviewing
+                batch renewals or deletions before applying them.
               </p>
               <ul class="tags" aria-label="Technologies">
-                <li>CSS Grid</li>
-                <li>Flexbox</li>
-                <li>Vanilla JavaScript</li>
+                <li>Python</li>
+                <li>CustomTkinter</li>
+                <li>SQLite</li>
               </ul>
+
+              <p><a class="button button-primary" href="./marketplace-demo.html">Open workbench demo</a></p>
 
               <details>
                 <summary>Implementation details</summary>
                 <p>
-                  The player supports play, pause, track skipping, and volume
-                  adjustments. The progress bar follows playback, and the
-                  control icon reflects the current state.
+                  The browser runs the desktop app’s Python listing logic in
+                  WebAssembly. The demo validates batch counts, saves drafts
+                  without publishing, and applies changes only to confirmed
+                  sample listings. It does not connect to Facebook.
                 </p>
               </details>
             </div>

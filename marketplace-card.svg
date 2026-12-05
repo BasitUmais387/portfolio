@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+  <rect width="720" height="360" fill="#101524"/>
+  <rect x="61" y="36" width="598" height="288" rx="22" fill="#1b2335" stroke="#435275" stroke-width="2"/>
+  <rect x="87" y="63" width="177" height="18" rx="8" fill="#9ee6ff"/>
+  <text x="87" y="120" font-family="system-ui,sans-serif" fill="#f3f5ff" font-size="28" font-weight="700">Listing Workbench</text>
+  <rect x="87" y="146" width="257" height="148" rx="12" fill="#141b2b" stroke="#435275"/>
+  <rect x="364" y="146" width="270" height="148" rx="12" fill="#141b2b" stroke="#435275"/>
+  <g font-family="system-ui,sans-serif" fill="#f3f5ff" font-size="15" font-weight="600">
+    <text x="104" y="177">Create drafts</text><text x="381" y="177">Manage sample listings</text>
+  </g>
+  <g fill="#3d506c">
+    <rect x="104" y="195" width="222" height="24" rx="6"/><rect x="104" y="228" width="222" height="18" rx="5"/>
+    <rect x="409" y="199" width="187" height="10" rx="4"/><rect x="409" y="229" width="153" height="10" rx="4"/>
+    <rect x="409" y="259" width="174" height="10" rx="4"/>
+  </g>
+  <g fill="#9ee6ff"><rect x="104" y="255" width="111" height="20" rx="6"/><rect x="382" y="197" width="14" height="14" rx="3"/></g>
+  <g fill="none" stroke="#7086a4" stroke-width="2"><rect x="382" y="227" width="14" height="14" rx="3"/><rect x="382" y="257" width="14" height="14" rx="3"/></g>
+  <path d="m385 204 3 3 5-6" fill="none" stroke="#183753" stroke-width="2"/>
+</svg>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Marketplace Workbench | Python Demo</title>
+  <link rel="stylesheet" href="marketplace-demo.css">
+  <script defer src="https://cdn.jsdelivr.net/pyodide/v0.28.3/full/pyodide.js" integrity="sha384-4X7gSPzQ4pHfjTE5aBEPJAQcHu55sciq+NWO3OUOZ3zHSJhn4te9CBjUyRSr+nei" crossorigin="anonymous"></script>
+  <script defer src="marketplace-demo.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="back" href="./#projects">← Back to portfolio</a>
+      <p class="badge">PYTHON IN THE BROWSER · SAMPLE DATA</p>
+      <h1>Marketplace Workbench</h1>
+      <p class="subtitle">Save drafts, renew selected listings, and review deletions. This demo runs the desktop app’s Python and SQLite listing code in your browser. No Facebook account or live listings are involved.</p>
+      <p class="runtime" id="runtime" role="status">Loading Python and SQLite…</p>
+    </header>
+    <p id="notice" role="status" aria-live="polite"></p>
+    <div class="grid">
+      <section>
+        <h2>Create drafts</h2>
+        <form id="create-form">
+          <div class="pair"><label>Title <input name="title" required maxlength="100" value="Sample oak console"></label>
+          <label>Draft count <input name="count" type="number" value="2" min="1" max="50" required></label></div>
+          <label>Price <input name="price" inputmode="decimal" required value="54.20"></label>
+          <label>Description <textarea name="description" minlength="20" maxlength="5000" required>Solid oak console with a narrow shelf underneath.</textarea></label>
+          <div class="pair"><label>Category <select name="category"></select></label>
+          <label>Condition <select name="condition"></select></label></div>
+          <label>Tags <input name="tags" value="oak, console"></label>
+          <fieldset id="options"><legend>Listing options</legend></fieldset>
+          <button type="submit" disabled>Review draft batch</button>
+        </form>
+        <h3>Saved drafts</h3>
+        <ul id="drafts"></ul>
+      </section>
+      <section>
+        <h2>Manage sample listings</h2>
+        <form id="batch-form">
+          <div class="pair"><label>Action <select name="action"><option value="renew">Renew</option><option value="delete">Delete</option></select></label>
+          <label>Listing count <input name="count" type="number" value="1" min="1" max="50" required></label></div>
+          <fieldset id="rows"><legend>Choose exact listings</legend></fieldset>
+          <button type="submit" disabled>Review selected listings</button>
+        </form>
+      </section>
+    </div>
+    <p class="footer">Use fictional details. Demo drafts are saved only in this browser. <a href="Marketplace-Listing-Workbench.zip" download>Download the desktop Python app and source</a></p>
+  </main>
+  <dialog id="review" aria-labelledby="review-title">
+    <h2 id="review-title">Review batch</h2>
+    <p id="review-copy"></p>
+    <ul id="review-rows"></ul>
+    <div class="buttons"><button type="button" id="cancel">Cancel</button><button type="button" id="confirm">Confirm action</button></div>
+  </dialog>
+</body>
+</html>
