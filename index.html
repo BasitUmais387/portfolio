@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Frontend portfolio of Muhammad Basit Umais, featuring a dynamic e-commerce cart and a Spotify-inspired audio player."
+      content="Frontend portfolio of Muhammad Basit Umais, featuring an interactive running shoe storefront and a Spotify-inspired audio player."
     >
     <title>Muhammad Basit Umais | Frontend Developer</title>
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
@@ -63,19 +63,19 @@
           <article class="project-card card">
             <figure class="project-media">
               <img
-                src="./assets/cart.svg"
-                width="720"
-                height="360"
-                alt="Illustration of a product page with cart and quantity controls"
+                src="./running-store/black-side.webp"
+                width="680"
+                height="453"
+                alt="Side profile of a black running shoe from the storefront demo"
               >
-              <figcaption>UI illustration</figcaption>
+              <figcaption>Running shoe storefront demo</figcaption>
             </figure>
 
             <div class="project-copy">
-              <h3>E-commerce Cart</h3>
+              <h3>Free Run 5.0 Storefront</h3>
               <p>
-                A responsive product page with an interactive image gallery and
-                a cart that updates without reloading the page.
+                A responsive shoe store with synchronized color and image
+                galleries, a shopping bag that survives refresh, and a demo checkout.
               </p>
               <ul class="tags" aria-label="Technologies">
                 <li>HTML</li>
@@ -83,12 +83,16 @@
                 <li>Vanilla JavaScript</li>
               </ul>
 
+              <p><a class="button button-primary" href="./running-store/">Open storefront demo</a></p>
+
               <details>
                 <summary>Implementation details</summary>
                 <p>
-                  Shoppers can add or remove items, change quantities, and see
-                  updated totals immediately. A modal shows the cart, and
-                  thumbnail buttons switch the main product image.
+                  Changing the color updates the main gallery and all four
+                  preview images below it. The bag tracks sizes and quantities,
+                  recalculates delivery costs, and keeps items after a declined
+                  test payment. This demo uses sample data and does not process
+                  real orders.
                 </p>
               </details>
             </div>
